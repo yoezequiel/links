@@ -1,80 +1,161 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>yoezequiel</title>
-  <link rel="icon" href="/profile.png" type="image/x-icon" />
+  <meta name="description" content="Links oficiales de yoezequiel: portfolio, blog, redes, proyectos y contenido.">
+  <title>yoezequiel | Links</title>
+  <link rel="icon" href="profile.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.4/css/all.css">
   <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <section class="animated-background">
-    <div id="stars1"></div>
-    <div id="stars2"></div>
-    <div id="stars3"></div>
-  </section>
+  <main class="shell" aria-label="Links de yoezequiel">
+    <section class="profile" aria-labelledby="profile-title">
+      <div class="signal-track" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
 
-  <div class="profile">
-    <div class="avatar-ring">
-      <a id="profilePicture" href="#popup">
-        <img src="/profile.png" alt="Profile Picture">
+      <p class="eyebrow">Developer / Writer / Creator</p>
+      <h1 id="profile-title">@yoezequiel</h1>
+      <p class="profile-copy">Construyo productos, escribo sobre tecnología y comparto lo que voy aprendiendo en público.</p>
+
+      <a class="portrait-frame" id="profilePicture" href="#popup" aria-label="Ver foto de perfil ampliada">
+        <img src="profile.png" alt="Ilustración de yoezequiel saludando desde una laptop">
       </a>
-    </div>
-    <div id="userName">@yoezequiel</div>
-    <div id="userBio">Developer · Writer · Creator</div>
-  </div>
 
-  <div class="overlay" id="popup">
-    <div class="popup">
-      <div class="popup-photo">
-        <a href="/profile.png" target="_blank">
-          <img src="/profile.png" alt="Profile Picture">
+      <div class="profile-tags" aria-label="Temas principales">
+        <span>Code</span>
+        <span>Ideas</span>
+        <span>Live</span>
+      </div>
+    </section>
+
+    <section class="links-area" aria-labelledby="links-title">
+      <div class="links-heading">
+        <p class="eyebrow">Canales</p>
+        <h2 id="links-title">Entradas rápidas</h2>
+      </div>
+
+      <div id="links" class="link-grid">
+        <a class="link link-feature" href="https://yoezequiel.dev/" target="_blank" rel="noopener" style="--brand: #54d6d3">
+          <span class="link-icon"><i class="fas fa-globe" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Portafolio</strong>
+            <small>Proyectos, experiencia y trabajo</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://blog.yoezequiel.dev/" target="_blank" rel="noopener" style="--brand: #ffdf85">
+          <span class="link-icon"><i class="fas fa-pen" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Blog</strong>
+            <small>Notas y aprendizajes</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://github.com/yoezequiel" target="_blank" rel="noopener" style="--brand: #f1f5f9">
+          <span class="link-icon"><i class="fab fa-github" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>GitHub</strong>
+            <small>Código y experimentos</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://www.linkedin.com/in/yoezequiel/" target="_blank" rel="noopener" style="--brand: #68b7ff">
+          <span class="link-icon"><i class="fab fa-linkedin" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>LinkedIn</strong>
+            <small>Perfil profesional</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://liralatente.vercel.app" target="_blank" rel="noopener" style="--brand: #f6b6ca">
+          <span class="link-icon"><i class="fas fa-feather-alt" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Poesía</strong>
+            <small>Lira Latente</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://www.instagram.com/yoezequiel_/" target="_blank" rel="noopener" style="--brand: #ff87ad">
+          <span class="link-icon"><i class="fab fa-instagram" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Instagram</strong>
+            <small>Historias y updates</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://www.tiktok.com/@yoezequiel0" target="_blank" rel="noopener" style="--brand: #69c9d0">
+          <span class="link-icon"><i class="fab fa-tiktok" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>TikTok</strong>
+            <small>Clips y contenido corto</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://twitter.com/yoezequiel_" target="_blank" rel="noopener" style="--brand: #65caff">
+          <span class="link-icon"><i class="fab fa-twitter" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Twitter</strong>
+            <small>Ideas al vuelo</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://www.youtube.com/@yoezequielgaming" target="_blank" rel="noopener" style="--brand: #ff7c78">
+          <span class="link-icon"><i class="fab fa-youtube" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>YouTube</strong>
+            <small>Gaming y videos</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link" href="https://www.twitch.tv/yoezequiel_" target="_blank" rel="noopener" style="--brand: #b78cff">
+          <span class="link-icon"><i class="fab fa-twitch" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Twitch</strong>
+            <small>Streams en vivo</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
+        </a>
+
+        <a class="link support-link" href="https://cafecito.app/yoezequieldev" target="_blank" rel="noopener" style="--brand: #d7a16f">
+          <span class="link-icon"><i class="fas fa-coffee" aria-hidden="true"></i></span>
+          <span class="link-text">
+            <strong>Invitame un café</strong>
+            <small>Apoyá el contenido</small>
+          </span>
+          <span class="link-arrow"><i class="fas fa-arrow-up" aria-hidden="true"></i></span>
         </a>
       </div>
-      <a class="popup-close" onclick="history.back()">&times;</a>
-    </div>
-  </div>
+    </section>
+  </main>
 
-  <div id="links">
-    <a class="link" href="https://yoezequiel.dev/" target="_blank" style="--brand: #5ee7df">
-      <i class="fas fa-globe"></i><span>Portafolio</span>
-    </a>
-    <a class="link" href="https://blog.yoezequiel.dev/" target="_blank" style="--brand: #5ee7df">
-      <i class="fas fa-pen"></i><span>Blog</span>
-    </a>
-    <a class="link" href="https://github.com/yoezequiel" target="_blank" style="--brand: #e6edf3">
-      <i class="fab fa-github"></i><span>GitHub</span>
-    </a>
-    <a class="link" href="https://www.linkedin.com/in/yoezequiel/" target="_blank" style="--brand: #4da6ff">
-      <i class="fab fa-linkedin"></i><span>LinkedIn</span>
-    </a>
-    <a class="link" href="https://www.instagram.com/yoezequiel_/" target="_blank" style="--brand: #f06292">
-      <i class="fab fa-instagram"></i><span>Instagram</span>
-    </a>
-    <a class="link" href="https://www.tiktok.com/@yoezequiel0" target="_blank" style="--brand: #69c9d0">
-      <i class="fab fa-tiktok"></i><span>TikTok</span>
-    </a>
-    <a class="link" href="https://twitter.com/yoezequiel_" target="_blank" style="--brand: #4fc3f7">
-      <i class="fab fa-twitter"></i><span>Twitter</span>
-    </a>
-    <a class="link" href="https://www.youtube.com/@yoezequielgaming" target="_blank" style="--brand: #ef5350">
-      <i class="fab fa-youtube"></i><span>YouTube</span>
-    </a>
-    <a class="link" href="https://www.twitch.tv/yoezequiel_" target="_blank" style="--brand: #ab7ae0">
-      <i class="fab fa-twitch"></i><span>Twitch</span>
-    </a>
-    <a class="link" href="https://liralatente.vercel.app" target="_blank" style="--brand: #e8c56d">
-      <i class="fas fa-feather-alt"></i><span>Poesía</span>
-    </a>
-    <a class="link cafecito-link" href="https://cafecito.app/yoezequieldev" rel="noopener" target="_blank" style="--brand: #c8956c">
-      <i class="fas fa-coffee"></i><span>Invitame un café</span>
-    </a>
+  <div class="overlay" id="popup" role="dialog" aria-modal="true" aria-label="Foto de perfil ampliada">
+    <div class="popup">
+      <a href="#" class="popup-close" aria-label="Cerrar">
+        <i class="fas fa-times" aria-hidden="true"></i>
+      </a>
+      <a class="popup-photo" href="profile.png" target="_blank" rel="noopener">
+        <img src="profile.png" alt="Ilustración de yoezequiel saludando desde una laptop">
+      </a>
+    </div>
   </div>
 </body>
 
